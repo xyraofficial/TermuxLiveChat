@@ -1,0 +1,5 @@
+{
+  "description": "A high-performance realtime live chat application with Supabase integration, featuring secure authentication, public message boards, and user profile management with a mobile-first UI.",
+  "requestFramePermissions": [],
+  "name": "App"
+}
